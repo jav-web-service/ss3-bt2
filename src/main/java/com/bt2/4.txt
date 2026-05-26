@@ -1,0 +1,5 @@
+Nhóm 5xx là lỗi phía server.
+
+Trường hợp lỗi chung không xác định → dùng 500 Internal Server Error.
+
+Ý nghĩa: server gặp lỗi trong quá trình xử lý, không thể hoàn thành request.

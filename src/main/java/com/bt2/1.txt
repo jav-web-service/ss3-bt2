@@ -1,0 +1,15 @@
+Method: POST → dùng để gửi dữ liệu mới lên server.
+
+URL: /api/sanpham → endpoint để tạo sản phẩm.
+
+Headers:
+
+Host: example.com → tên miền server nhận request.
+
+Content-Type: application/json → dữ liệu trong body là JSON.
+
+Authorization: Bearer abc123 → token xác thực người dùng.
+
+Content-Length: 48 → độ dài nội dung body (48 byte).
+
+Body: {"ten":"Laptop","gia":15000000,"tonkho":10} → dữ liệu sản phẩm gửi lên.

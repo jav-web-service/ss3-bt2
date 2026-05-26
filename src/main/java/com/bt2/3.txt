@@ -1,0 +1,5 @@
+Request: GET /api/sanpham/999
+
+Nếu sản phẩm không tồn tại → server trả về 404 Not Found.
+
+Ý nghĩa: resource được yêu cầu không có trên server.
